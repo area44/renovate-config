@@ -18,7 +18,7 @@
     "validate": "renovate-config-validator default.json"
   },
   "devDependencies": {
-    "renovate": "^44.264.1"
+    "renovate": "^45.4.0"
   },
   "packageManager": "pnpm@12.23.0"
 }
